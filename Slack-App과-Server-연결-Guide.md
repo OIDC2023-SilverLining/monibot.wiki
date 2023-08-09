@@ -20,7 +20,7 @@ https://api.slack.com/apps 에 접속하여 **Slack App**을 생성한다.
 
 ![image](https://github.com/OIDC2023-SilverLining/monibot/assets/85832018/256b462d-e7fa-4183-8649-d5db6af3c411)
 
-위의 그림과 같은 화면이 나오면, 등록할 command 명을 입력하고, **실제 서버 URL**(Request URL)을 입력한다. (해당 URL과 Slack App이 통신을 할 수 있게 된다.)
+위의 그림과 같은 화면이 나오면, 등록할 command 명을 입력하고, **실제 서버 URL**(Request URL/slack/question)을 입력한다. (해당 URL과 Slack App이 통신을 할 수 있게 된다.)
 
 # 4. Incoming Webhooks
 
