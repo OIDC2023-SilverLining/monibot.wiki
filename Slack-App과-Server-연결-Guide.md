@@ -1,4 +1,4 @@
-# 1.Create APP 
+# 1. Create APP 
 
 https://api.slack.com/apps 에 접속하여 **Slack App**을 생성한다.
 
